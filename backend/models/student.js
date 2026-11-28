@@ -1,4 +1,4 @@
-import mongoose from "mongoose"
+// import mongoose from "mongoose"
 // const studentScheme=new mongoose.Schema({
 //     name:String,
 //     age:Number,
