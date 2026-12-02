@@ -19,6 +19,7 @@ const userSchema=new mongoose.Schema({
     email:{
         type:String,
         required:true,
+        // unique:true,
     },
     role:{
         type:String,
@@ -52,6 +53,7 @@ userSchema.pre('find',function(){
     this.where({isActive:true})
 })
 
-
+//for indexing add this line (jis py bi index lagana chty hain jesy email py lgya hain provide detail)
+userSchema.index({email:1}, {unique: true})
 const User=mongoose.model('User',userSchema)
 export default User;
